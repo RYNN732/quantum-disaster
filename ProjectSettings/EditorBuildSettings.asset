@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: 13070929f2d2dc3468bb951653444db6
+  - enabled: 1
+    path: Assets/Scenes/FirstScenex.unity
+    guid: 5c3fd5022f0640d4e9cff7f84d1687fe
+  - enabled: 1
+    path: Assets/Scenes/Tutorial.unity
+    guid: 3130a36f1644ee645bd5ba0b7d006c60
+  - enabled: 1
+    path: Assets/Scenes/firstmap.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 0
+    path: Assets/Scenes/firstmap.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/SonSahne.unity
+    guid: ce0bc375b3cf4f64c9f7e6d32e0ce707
+  - enabled: 1
+    path: Assets/Scenes/PauseMenuScene.unity
+    guid: 7f29c8cf1cbeb4b47959f9793a1b3d70
+  - enabled: 0
+    path: Assets/Scenes/secondmap.unity
+    guid: 3e56cd3b6909e1b439558c1d77223974
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  m_UseUCBPForAssetBundles: 0

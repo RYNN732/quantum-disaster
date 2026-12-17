@@ -1,0 +1,2435 @@
+fileFormatVersion: 2
+guid: 3b3efaeb4521ded43aa5f617839d9f36
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1478174033629528244
+    second: "i\xE7 blok_0"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 62
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "i\xE7 blok_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1129
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b0c1bea377838410800000000000000
+      internalID: 1478174033629528244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_1"
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 1129
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c95e7c5047b5353498b3b3e23d535ff4
+      internalID: -984735954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_2"
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 1129
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f63c6b0a4adc8142ae9d281823c5cc3
+      internalID: -365030554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_3"
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 1129
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2195c7158469b6f45a8ec5f196a58b9f
+      internalID: 473254394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_4"
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 1129
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ebcfa3fc0a52b844935dda6c62f5d53
+      internalID: 1189666444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_5"
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 1129
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d78d29a801d7834ca0c709c65a6e4b9
+      internalID: -426597220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_6"
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 1129
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1066b4222c3e1e4b9230f8037a2e02f
+      internalID: 1639094640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_7"
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 1129
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57c201b8fbbc4b44bbbfa37d9db72ce5
+      internalID: -205192144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_8"
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 1129
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0e9ffc2f51947c458b9c5cfc59871d2
+      internalID: -1081700893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_9"
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 1129
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1cf3a3bb84f2684380519cc86f692a5
+      internalID: 626748695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_10"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1004
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74da9de3dcc318b4a963bb99c66ea264
+      internalID: -321944808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_11"
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 1004
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35fa465b83378a84fbc93a9e24f9908b
+      internalID: 1432789518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_12"
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 1004
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c39784adcaef5d54bbda61ba72d30504
+      internalID: 282982520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_13"
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 1004
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f27cf12cc16759e4f9a0f1f7ba2494ca
+      internalID: 534399319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_14"
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 1004
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f0a12a0917424540a7304f62c5d6990
+      internalID: -1372904931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_15"
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 1004
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3911da9f78b47174c9decc94e6416a3e
+      internalID: -1065880238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_16"
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 1004
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e56f20a3eea18f43a8889e8afad853c
+      internalID: -1893826738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_17"
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 1004
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a8f55cd643b0744c9c8c790662adcf3
+      internalID: 712133484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_18"
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 1004
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf842f286bef34a47ae0f47b56de6a38
+      internalID: 323625844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_19"
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 1004
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2619130dd89d47141abb4031fd7341e1
+      internalID: 1784382717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_20"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 879
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4170b1ed56b233246b3d1a7dfade6ace
+      internalID: -1576542672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_21"
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 879
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2342ba1d50ee87244b803122c484326c
+      internalID: -325007161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_22"
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 879
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc4c891375c0220489fb99fc5fd204f0
+      internalID: -1584706093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_23"
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 879
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22f32c4e4e8fb4842b7f1e0c0ef35151
+      internalID: 1763398916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_24"
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 879
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f74989f26af7e34c8d3951d40e48334
+      internalID: -543317969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_25"
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 879
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 356057376cb16174696661d8f980a998
+      internalID: -14270544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_26"
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 879
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a5f8756b5d0c5246baf3fa12513b6ea
+      internalID: 452955072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_27"
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 879
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b36c405b6fb46f646b78f4f7ab85f80d
+      internalID: 952597469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_28"
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 879
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29be04f735343ba4fafc32bef26c1d98
+      internalID: -1388764051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_29"
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 879
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e37045ad9e7e4d4bb72df62119f93e8
+      internalID: 329075089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_30"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 754
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60bc0aff064e7e34b9fcf6298c4d43cb
+      internalID: 1166867745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_31"
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 754
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d26430fa48177241930604efa782a64
+      internalID: -279142850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_32"
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 754
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3093f46497711a346b2fa0893c537019
+      internalID: -1706793485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_33"
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 754
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f14e1ecc57e2842419b516656387b59e
+      internalID: 1561837317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_34"
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 754
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50c80444e95552b478e7914ed4361887
+      internalID: 990152841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_35"
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 754
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2e7f0babb9976e4682a612c86b86d3f
+      internalID: 1994203151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_36"
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 754
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 648d52a632294a8499cd9268a88340ba
+      internalID: -1464756198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_37"
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 754
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61a60c5a3250be545a06072d01c501d3
+      internalID: -297783268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_38"
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 754
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8481763c394dde1429404b627a9f4ee8
+      internalID: 752505902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_39"
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 754
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 509ffba5cc7c07140a42a54e5a3f101a
+      internalID: -1110491952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_40"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 629
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3af0a7154a0273f4f9b7f6bc61180943
+      internalID: 1676349742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_41"
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 629
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39eb65e3b2aab034ea05739428b8d15e
+      internalID: -1345147368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_42"
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 629
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0731d1afd24a8d44a762c233072b64f
+      internalID: 409497978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_43"
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 629
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2f95dc18addde2408d0d3dc439c0fe8
+      internalID: -2120769280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_44"
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 629
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5900e0754ed998a4e868092c7b46539b
+      internalID: -1308289212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_45"
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 629
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27c1e78a26340e84b8e46e182611e6f0
+      internalID: -1391404859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_46"
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 629
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07bcefcf52bf00e40812dea2f516b4a9
+      internalID: 1557071490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_47"
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 629
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7da0833e1f1497749bd5c5c4fa009b1d
+      internalID: -1982641600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_48"
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 629
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04def0ffffeab0740bd98fc48d0d2e83
+      internalID: 1521880831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_49"
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 629
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e30dd14a2b97124f967b0aa76af7d70
+      internalID: -1711345125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_50"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 504
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b70cce6705fa731459713f9bfaf8ff0d
+      internalID: 1148617745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_51"
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 504
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c519be01e396ba84a812ad494aa2f88e
+      internalID: 262094532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_52"
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 504
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eae7ebcfe57ec184c88b97dca9b4ebd3
+      internalID: -1907033458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_53"
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 504
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e23e0bf1c3889f14fa1ae3f4bb148917
+      internalID: -1970997934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_54"
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 504
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab2ef0e5d4bc61a43a1760d8fc3bb9b0
+      internalID: 709060639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_55"
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 504
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee6ebf5055583dc4fb64ee1349d2bc4d
+      internalID: -995666196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_56"
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 504
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f2e6aa8f763b4c45a277f886d8e0593
+      internalID: 2048594660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_57"
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 504
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7291d366b49d7b6439e7a81a9d7594f4
+      internalID: 1093090270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_58"
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 504
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61e5f65d8766e3f4cae2bdfb56c22cf2
+      internalID: 1938249727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_59"
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 504
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 160182e3bc490c24f94d1917cc133c6f
+      internalID: -492881551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_60"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 379
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24c17a9d118a69340a15012274a68e7c
+      internalID: -948889628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_61"
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 379
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c8e1bd23e24a9c4da807b19e6173d01
+      internalID: 1824214342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_62"
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 379
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b48932617badaca46912230e4a86ab53
+      internalID: -712212462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_63"
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 379
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75815b136e2b4294cbb711c7581e191f
+      internalID: 976574356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_64"
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 379
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db391bec5ee0daf4c92efc49e950d9fa
+      internalID: -1122442354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_65"
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 379
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb63c10ecb7d4b240881418df02b6020
+      internalID: -1145146715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_66"
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 379
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 980e2d9c661954244af1c6165c9c470b
+      internalID: 1242889714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_67"
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 379
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78ab0a27834f0564ca0b56cfee7bd6ff
+      internalID: -1277644479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_68"
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 379
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bb499abb5a54c6469860e385c478302
+      internalID: -871748576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_69"
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 379
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 567e5899b6e6685449b73cd19a3cef99
+      internalID: -1590874249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_70"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 254
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02ac0356fec01bf4792053506bc9bb00
+      internalID: -1955602766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_71"
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 254
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30818a7d18dcefe45b7b37db6658d1b7
+      internalID: 111888505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_72"
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 254
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7846c2112003554e95ff994dfc99a35
+      internalID: 802121817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_73"
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 254
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c8d8989732a01046a0d39224399209e
+      internalID: 2017675479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_74"
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 254
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8fa6267fd682844d9fbd923655dd4e6
+      internalID: -1638522750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_75"
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 254
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c3d04e9dcadedd4b81670598d3a3e0a
+      internalID: -479746089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_76"
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 254
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1dce837dbc693e84a829ba1c14fe5bc2
+      internalID: -1089376763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_77"
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 254
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0541345856e7964ea0e39f2345ff4d8
+      internalID: 541501310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_78"
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 254
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce1a8f71125706648a9295583db5948b
+      internalID: -1518571122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_79"
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 254
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc77b21e75dc53349a16effe9b87c3d8
+      internalID: 387022128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_80"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 129
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 313caf177293aac449cc1c42f9d354a4
+      internalID: 1497230379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_81"
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 129
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72995cf508783d54f9109227f99bc519
+      internalID: -1433134145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_82"
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 129
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 088f3d025c608ae489b2c83e63246ae6
+      internalID: 861755251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_83"
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 129
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10c00dd56d49cc24ab4904a9780a1012
+      internalID: 1404484966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_84"
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 129
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a88e1a62059ee7749b0662bb4d07b5c5
+      internalID: 729822499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_85"
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 129
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1084a75246ddfc348938ad8651537441
+      internalID: -363165956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_86"
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 129
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8da545f0781c08d47ac65d8949946631
+      internalID: -1493716272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_87"
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 129
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9f87edbaf86d5349b6a6fd205f9a0c1
+      internalID: 103623725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_88"
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 129
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61ab9b1e012e70844aae4a950ae9146a
+      internalID: 1236459082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_89"
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 129
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa3c5e76706b6a143a8e8c44501c5cdd
+      internalID: 1211331534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_90"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2854a82d04e793543bd16b2bd26ec46a
+      internalID: 264507008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_91"
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 4
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67657c61de470744180b8b1136d41fd4
+      internalID: -518214883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_92"
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 4
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c00b6efc4fd709144bb41368dbff4e01
+      internalID: 1984210545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_93"
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 4
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49b5b7e1e14b92c4eb4a7901d7fee83f
+      internalID: -766953983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_94"
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 4
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 073fb4fd94af13b4fbce33a7da8330c9
+      internalID: -1793451393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_95"
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 4
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7253e74b5b784394090455cf0a859265
+      internalID: 1702463758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_96"
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 4
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a60645bc09904c44c8a9a472f4f1b102
+      internalID: 481278529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_97"
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 4
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eae35b9093299044caa845d8e8f5369f
+      internalID: -1283557427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_98"
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 4
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c79b9b3397853844c91f04321d86de20
+      internalID: 2109666968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "i\xE7 blok_99"
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 4
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46cb165abe3e8d5419495920e67fbeb8
+      internalID: -458278380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 56a69db8c5d6f5b40865e1457b8e7728
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":125.0,"y":125.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      "i\xE7 blok_0": 1478174033629528244
+      "i\xE7 blok_1": -984735954
+      "i\xE7 blok_10": -321944808
+      "i\xE7 blok_11": 1432789518
+      "i\xE7 blok_12": 282982520
+      "i\xE7 blok_13": 534399319
+      "i\xE7 blok_14": -1372904931
+      "i\xE7 blok_15": -1065880238
+      "i\xE7 blok_16": -1893826738
+      "i\xE7 blok_17": 712133484
+      "i\xE7 blok_18": 323625844
+      "i\xE7 blok_19": 1784382717
+      "i\xE7 blok_2": -365030554
+      "i\xE7 blok_20": -1576542672
+      "i\xE7 blok_21": -325007161
+      "i\xE7 blok_22": -1584706093
+      "i\xE7 blok_23": 1763398916
+      "i\xE7 blok_24": -543317969
+      "i\xE7 blok_25": -14270544
+      "i\xE7 blok_26": 452955072
+      "i\xE7 blok_27": 952597469
+      "i\xE7 blok_28": -1388764051
+      "i\xE7 blok_29": 329075089
+      "i\xE7 blok_3": 473254394
+      "i\xE7 blok_30": 1166867745
+      "i\xE7 blok_31": -279142850
+      "i\xE7 blok_32": -1706793485
+      "i\xE7 blok_33": 1561837317
+      "i\xE7 blok_34": 990152841
+      "i\xE7 blok_35": 1994203151
+      "i\xE7 blok_36": -1464756198
+      "i\xE7 blok_37": -297783268
+      "i\xE7 blok_38": 752505902
+      "i\xE7 blok_39": -1110491952
+      "i\xE7 blok_4": 1189666444
+      "i\xE7 blok_40": 1676349742
+      "i\xE7 blok_41": -1345147368
+      "i\xE7 blok_42": 409497978
+      "i\xE7 blok_43": -2120769280
+      "i\xE7 blok_44": -1308289212
+      "i\xE7 blok_45": -1391404859
+      "i\xE7 blok_46": 1557071490
+      "i\xE7 blok_47": -1982641600
+      "i\xE7 blok_48": 1521880831
+      "i\xE7 blok_49": -1711345125
+      "i\xE7 blok_5": -426597220
+      "i\xE7 blok_50": 1148617745
+      "i\xE7 blok_51": 262094532
+      "i\xE7 blok_52": -1907033458
+      "i\xE7 blok_53": -1970997934
+      "i\xE7 blok_54": 709060639
+      "i\xE7 blok_55": -995666196
+      "i\xE7 blok_56": 2048594660
+      "i\xE7 blok_57": 1093090270
+      "i\xE7 blok_58": 1938249727
+      "i\xE7 blok_59": -492881551
+      "i\xE7 blok_6": 1639094640
+      "i\xE7 blok_60": -948889628
+      "i\xE7 blok_61": 1824214342
+      "i\xE7 blok_62": -712212462
+      "i\xE7 blok_63": 976574356
+      "i\xE7 blok_64": -1122442354
+      "i\xE7 blok_65": -1145146715
+      "i\xE7 blok_66": 1242889714
+      "i\xE7 blok_67": -1277644479
+      "i\xE7 blok_68": -871748576
+      "i\xE7 blok_69": -1590874249
+      "i\xE7 blok_7": -205192144
+      "i\xE7 blok_70": -1955602766
+      "i\xE7 blok_71": 111888505
+      "i\xE7 blok_72": 802121817
+      "i\xE7 blok_73": 2017675479
+      "i\xE7 blok_74": -1638522750
+      "i\xE7 blok_75": -479746089
+      "i\xE7 blok_76": -1089376763
+      "i\xE7 blok_77": 541501310
+      "i\xE7 blok_78": -1518571122
+      "i\xE7 blok_79": 387022128
+      "i\xE7 blok_8": -1081700893
+      "i\xE7 blok_80": 1497230379
+      "i\xE7 blok_81": -1433134145
+      "i\xE7 blok_82": 861755251
+      "i\xE7 blok_83": 1404484966
+      "i\xE7 blok_84": 729822499
+      "i\xE7 blok_85": -363165956
+      "i\xE7 blok_86": -1493716272
+      "i\xE7 blok_87": 103623725
+      "i\xE7 blok_88": 1236459082
+      "i\xE7 blok_89": 1211331534
+      "i\xE7 blok_9": 626748695
+      "i\xE7 blok_90": 264507008
+      "i\xE7 blok_91": -518214883
+      "i\xE7 blok_92": 1984210545
+      "i\xE7 blok_93": -766953983
+      "i\xE7 blok_94": -1793451393
+      "i\xE7 blok_95": 1702463758
+      "i\xE7 blok_96": 481278529
+      "i\xE7 blok_97": -1283557427
+      "i\xE7 blok_98": 2109666968
+      "i\xE7 blok_99": -458278380
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

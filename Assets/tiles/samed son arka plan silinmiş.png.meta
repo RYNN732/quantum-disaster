@@ -1,0 +1,750 @@
+fileFormatVersion: 2
+guid: 8ed98d24d0d2f654cbed8c0709689e6b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5280591469143406027
+    second: "samed son arka plan silinmi\u015F_0"
+  - first:
+      213: -7999344074404730480
+    second: "samed son arka plan silinmi\u015F_1"
+  - first:
+      213: -8858823879419469821
+    second: "samed son arka plan silinmi\u015F_2"
+  - first:
+      213: 7794131727770952064
+    second: "samed son arka plan silinmi\u015F_3"
+  - first:
+      213: -270328911841758012
+    second: "samed son arka plan silinmi\u015F_4"
+  - first:
+      213: -746783683392021169
+    second: "samed son arka plan silinmi\u015F_5"
+  - first:
+      213: -6832995454272995376
+    second: "samed son arka plan silinmi\u015F_6"
+  - first:
+      213: 7852221148314126064
+    second: "samed son arka plan silinmi\u015F_7"
+  - first:
+      213: 2238832034176118950
+    second: "samed son arka plan silinmi\u015F_8"
+  - first:
+      213: 5689100442627766426
+    second: "samed son arka plan silinmi\u015F_9"
+  - first:
+      213: 1806829900322644132
+    second: "samed son arka plan silinmi\u015F_10"
+  - first:
+      213: 4327228011464907424
+    second: "samed son arka plan silinmi\u015F_11"
+  - first:
+      213: 4864177010384493694
+    second: "samed son arka plan silinmi\u015F_12"
+  - first:
+      213: -4403551971468907326
+    second: "samed son arka plan silinmi\u015F_13"
+  - first:
+      213: 1533858296355182025
+    second: "samed son arka plan silinmi\u015F_14"
+  - first:
+      213: -7094125999007518604
+    second: "samed son arka plan silinmi\u015F_15"
+  - first:
+      213: 2001186445800243987
+    second: "samed son arka plan silinmi\u015F_16"
+  - first:
+      213: 4242325309311556419
+    second: "samed son arka plan silinmi\u015F_17"
+  - first:
+      213: -7862684817088635677
+    second: "samed son arka plan silinmi\u015F_18"
+  - first:
+      213: -4027273139711054872
+    second: "samed son arka plan silinmi\u015F_19"
+  - first:
+      213: -7597241297789994820
+    second: "samed son arka plan silinmi\u015F_20"
+  - first:
+      213: 4682802512534121003
+    second: "samed son arka plan silinmi\u015F_21"
+  - first:
+      213: -6890876875263868670
+    second: "samed son arka plan silinmi\u015F_22"
+  - first:
+      213: 296651644404971560
+    second: "samed son arka plan silinmi\u015F_23"
+  - first:
+      213: 6191057659554508719
+    second: "samed son arka plan silinmi\u015F_24"
+  - first:
+      213: -4689639583952168769
+    second: "samed son arka plan silinmi\u015F_25"
+  - first:
+      213: -512437777170358642
+    second: "samed son arka plan silinmi\u015F_26"
+  - first:
+      213: -6724411198088721895
+    second: "samed son arka plan silinmi\u015F_27"
+  - first:
+      213: -38853446161495153
+    second: "samed son arka plan silinmi\u015F_28"
+  - first:
+      213: -2124314445119030314
+    second: "samed son arka plan silinmi\u015F_29"
+  - first:
+      213: -1024744391700842925
+    second: "samed son arka plan silinmi\u015F_30"
+  - first:
+      213: 3765875705972500785
+    second: "samed son arka plan silinmi\u015F_31"
+  - first:
+      213: -6605130843164344568
+    second: "samed son arka plan silinmi\u015F_32"
+  - first:
+      213: -9101516219639083242
+    second: "samed son arka plan silinmi\u015F_33"
+  - first:
+      213: -1201030821912586391
+    second: "samed son arka plan silinmi\u015F_34"
+  - first:
+      213: -5619698246491750475
+    second: "samed son arka plan silinmi\u015F_35"
+  - first:
+      213: 7180583416552812115
+    second: "samed son arka plan silinmi\u015F_36"
+  - first:
+      213: -8053811125745404024
+    second: "samed son arka plan silinmi\u015F_37"
+  - first:
+      213: -5117054883403742193
+    second: "samed son arka plan silinmi\u015F_38"
+  - first:
+      213: -5480123022702765950
+    second: "samed son arka plan silinmi\u015F_39"
+  - first:
+      213: 2049869659698233706
+    second: "samed son arka plan silinmi\u015F_40"
+  - first:
+      213: 6414072976929765384
+    second: "samed son arka plan silinmi\u015F_41"
+  - first:
+      213: -8597723268150536409
+    second: "samed son arka plan silinmi\u015F_42"
+  - first:
+      213: -6214848696375377438
+    second: "samed son arka plan silinmi\u015F_43"
+  - first:
+      213: -3825750312935122269
+    second: "samed son arka plan silinmi\u015F_44"
+  - first:
+      213: 4382759642880361572
+    second: "samed son arka plan silinmi\u015F_45"
+  - first:
+      213: 89875925391027486
+    second: "samed son arka plan silinmi\u015F_46"
+  - first:
+      213: 8679429906623134747
+    second: "samed son arka plan silinmi\u015F_47"
+  - first:
+      213: -9025775743237218718
+    second: "samed son arka plan silinmi\u015F_48"
+  - first:
+      213: 3480718640220425864
+    second: "samed son arka plan silinmi\u015F_49"
+  - first:
+      213: 7562514557574115980
+    second: "samed son arka plan silinmi\u015F_50"
+  - first:
+      213: 3596932360704412138
+    second: "samed son arka plan silinmi\u015F_51"
+  - first:
+      213: 6095487311027673248
+    second: "samed son arka plan silinmi\u015F_52"
+  - first:
+      213: -6882143597416009915
+    second: "samed son arka plan silinmi\u015F_53"
+  - first:
+      213: 8472127945391386252
+    second: "samed son arka plan silinmi\u015F_54"
+  - first:
+      213: -6169508483840771941
+    second: "samed son arka plan silinmi\u015F_55"
+  - first:
+      213: 3010267900650926843
+    second: "samed son arka plan silinmi\u015F_56"
+  - first:
+      213: 2106040492401088851
+    second: "samed son arka plan silinmi\u015F_57"
+  - first:
+      213: -1598190349337876792
+    second: "samed son arka plan silinmi\u015F_58"
+  - first:
+      213: -4064751622221286096
+    second: "samed son arka plan silinmi\u015F_59"
+  - first:
+      213: 1707450413088005790
+    second: "samed son arka plan silinmi\u015F_60"
+  - first:
+      213: 4152371819435918787
+    second: "samed son arka plan silinmi\u015F_61"
+  - first:
+      213: -8924672121968039232
+    second: "samed son arka plan silinmi\u015F_62"
+  - first:
+      213: -5928377878646603637
+    second: "samed son arka plan silinmi\u015F_63"
+  - first:
+      213: -7810607178273717133
+    second: "samed son arka plan silinmi\u015F_64"
+  - first:
+      213: 5237344726444228553
+    second: "samed son arka plan silinmi\u015F_65"
+  - first:
+      213: -3209632616280005907
+    second: "samed son arka plan silinmi\u015F_66"
+  - first:
+      213: -1695007376721123162
+    second: "samed son arka plan silinmi\u015F_67"
+  - first:
+      213: -2895171316399687863
+    second: "samed son arka plan silinmi\u015F_68"
+  - first:
+      213: 2399517968031216773
+    second: "samed son arka plan silinmi\u015F_69"
+  - first:
+      213: -6380246307752247449
+    second: "samed son arka plan silinmi\u015F_70"
+  - first:
+      213: -2622667857351388410
+    second: "samed son arka plan silinmi\u015F_71"
+  - first:
+      213: 2628693467919268391
+    second: "samed son arka plan silinmi\u015F_72"
+  - first:
+      213: 3168848868754998527
+    second: "samed son arka plan silinmi\u015F_73"
+  - first:
+      213: -1899978732177207594
+    second: "samed son arka plan silinmi\u015F_74"
+  - first:
+      213: 3796054897708852178
+    second: "samed son arka plan silinmi\u015F_75"
+  - first:
+      213: -1968854654861279145
+    second: "samed son arka plan silinmi\u015F_76"
+  - first:
+      213: 2756723937579436620
+    second: "samed son arka plan silinmi\u015F_77"
+  - first:
+      213: 7391415716943006170
+    second: "samed son arka plan silinmi\u015F_78"
+  - first:
+      213: 4053639331727938453
+    second: "samed son arka plan silinmi\u015F_79"
+  - first:
+      213: 1106308774953144538
+    second: "samed son arka plan silinmi\u015F_80"
+  - first:
+      213: 9200472745053647589
+    second: "samed son arka plan silinmi\u015F_81"
+  - first:
+      213: 6079530241966287666
+    second: "samed son arka plan silinmi\u015F_82"
+  - first:
+      213: 7043005443205000810
+    second: "samed son arka plan silinmi\u015F_83"
+  - first:
+      213: 2750759770548276634
+    second: "samed son arka plan silinmi\u015F_84"
+  - first:
+      213: -4453101292473751212
+    second: "samed son arka plan silinmi\u015F_85"
+  - first:
+      213: -2942247244744593790
+    second: "samed son arka plan silinmi\u015F_86"
+  - first:
+      213: 1107382769240325829
+    second: "samed son arka plan silinmi\u015F_87"
+  - first:
+      213: -6806017341787837079
+    second: "samed son arka plan silinmi\u015F_88"
+  - first:
+      213: 1976172973615481124
+    second: "samed son arka plan silinmi\u015F_89"
+  - first:
+      213: 4668391017782326199
+    second: "samed son arka plan silinmi\u015F_90"
+  - first:
+      213: 292793938785676571
+    second: "samed son arka plan silinmi\u015F_91"
+  - first:
+      213: 2627317284229714277
+    second: "samed son arka plan silinmi\u015F_92"
+  - first:
+      213: 828344227066023537
+    second: "samed son arka plan silinmi\u015F_93"
+  - first:
+      213: 7147430788259093326
+    second: "samed son arka plan silinmi\u015F_94"
+  - first:
+      213: -8814762669180405988
+    second: "samed son arka plan silinmi\u015F_95"
+  - first:
+      213: 7272854372957706768
+    second: "samed son arka plan silinmi\u015F_96"
+  - first:
+      213: 6088525339040288214
+    second: "samed son arka plan silinmi\u015F_97"
+  - first:
+      213: 4678802224589599280
+    second: "samed son arka plan silinmi\u015F_98"
+  - first:
+      213: -2410789790629129032
+    second: "samed son arka plan silinmi\u015F_99"
+  - first:
+      213: -1074133877040217814
+    second: "samed son arka plan silinmi\u015F_100"
+  - first:
+      213: 3646789623342731063
+    second: "samed son arka plan silinmi\u015F_101"
+  - first:
+      213: -68004745382936529
+    second: "samed son arka plan silinmi\u015F_102"
+  - first:
+      213: 9195547315359844372
+    second: "samed son arka plan silinmi\u015F_103"
+  - first:
+      213: -9063982990324739936
+    second: "samed son arka plan silinmi\u015F_104"
+  - first:
+      213: 3140171985595862351
+    second: "samed son arka plan silinmi\u015F_105"
+  - first:
+      213: -6405317206360866747
+    second: "samed son arka plan silinmi\u015F_106"
+  - first:
+      213: 1738013760060372919
+    second: "samed son arka plan silinmi\u015F_107"
+  - first:
+      213: -8516966954037994419
+    second: "samed son arka plan silinmi\u015F_108"
+  - first:
+      213: -8758208805134173799
+    second: "samed son arka plan silinmi\u015F_109"
+  - first:
+      213: -4880406375699221292
+    second: "samed son arka plan silinmi\u015F_110"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 62
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "samed son arka plan silinmi\u015F_0"
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 854
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc53042a6fd684940800000000000000
+      internalID: 5280591469143406027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "samed son arka plan silinmi\u015F_1"
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 854
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 099eaf852fe9cf090800000000000000
+      internalID: -7999344074404730480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "samed son arka plan silinmi\u015F_2"
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 77
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30064732e922f0580800000000000000
+      internalID: -8858823879419469821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "samed son arka plan silinmi\u015F_3"
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 76
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 081a366e2815a2c60800000000000000
+      internalID: 7794131727770952064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "samed son arka plan silinmi\u015F_6"
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 852
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dff23c46d25c21a0800000000000000
+      internalID: -6832995454272995376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "samed son arka plan silinmi\u015F_9"
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 580
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a98785ed5beb3fe40800000000000000
+      internalID: 5689100442627766426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "samed son arka plan silinmi\u015F_45"
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 636
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4644dc1aca0b2dc30800000000000000
+      internalID: 4382759642880361572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "samed son arka plan silinmi\u015F_4"
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 191
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5deb80f29d2673b4da437562965b9825
+      internalID: -270328911841758012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 896deb638b01b7d4dbe4c1ac9ac38a21
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "samed son arka plan silinmi\u015F_0": 5280591469143406027
+      "samed son arka plan silinmi\u015F_1": -7999344074404730480
+      "samed son arka plan silinmi\u015F_10": 1806829900322644132
+      "samed son arka plan silinmi\u015F_100": -1074133877040217814
+      "samed son arka plan silinmi\u015F_101": 3646789623342731063
+      "samed son arka plan silinmi\u015F_102": -68004745382936529
+      "samed son arka plan silinmi\u015F_103": 9195547315359844372
+      "samed son arka plan silinmi\u015F_104": -9063982990324739936
+      "samed son arka plan silinmi\u015F_105": 3140171985595862351
+      "samed son arka plan silinmi\u015F_106": -6405317206360866747
+      "samed son arka plan silinmi\u015F_107": 1738013760060372919
+      "samed son arka plan silinmi\u015F_108": -8516966954037994419
+      "samed son arka plan silinmi\u015F_109": -8758208805134173799
+      "samed son arka plan silinmi\u015F_11": 4327228011464907424
+      "samed son arka plan silinmi\u015F_110": -4880406375699221292
+      "samed son arka plan silinmi\u015F_12": 4864177010384493694
+      "samed son arka plan silinmi\u015F_13": -4403551971468907326
+      "samed son arka plan silinmi\u015F_14": 1533858296355182025
+      "samed son arka plan silinmi\u015F_15": -7094125999007518604
+      "samed son arka plan silinmi\u015F_16": 2001186445800243987
+      "samed son arka plan silinmi\u015F_17": 4242325309311556419
+      "samed son arka plan silinmi\u015F_18": -7862684817088635677
+      "samed son arka plan silinmi\u015F_19": -4027273139711054872
+      "samed son arka plan silinmi\u015F_2": -8858823879419469821
+      "samed son arka plan silinmi\u015F_20": -7597241297789994820
+      "samed son arka plan silinmi\u015F_21": 4682802512534121003
+      "samed son arka plan silinmi\u015F_22": -6890876875263868670
+      "samed son arka plan silinmi\u015F_23": 296651644404971560
+      "samed son arka plan silinmi\u015F_24": 6191057659554508719
+      "samed son arka plan silinmi\u015F_25": -4689639583952168769
+      "samed son arka plan silinmi\u015F_26": -512437777170358642
+      "samed son arka plan silinmi\u015F_27": -6724411198088721895
+      "samed son arka plan silinmi\u015F_28": -38853446161495153
+      "samed son arka plan silinmi\u015F_29": -2124314445119030314
+      "samed son arka plan silinmi\u015F_3": 7794131727770952064
+      "samed son arka plan silinmi\u015F_30": -1024744391700842925
+      "samed son arka plan silinmi\u015F_31": 3765875705972500785
+      "samed son arka plan silinmi\u015F_32": -6605130843164344568
+      "samed son arka plan silinmi\u015F_33": -9101516219639083242
+      "samed son arka plan silinmi\u015F_34": -1201030821912586391
+      "samed son arka plan silinmi\u015F_35": -5619698246491750475
+      "samed son arka plan silinmi\u015F_36": 7180583416552812115
+      "samed son arka plan silinmi\u015F_37": -8053811125745404024
+      "samed son arka plan silinmi\u015F_38": -5117054883403742193
+      "samed son arka plan silinmi\u015F_39": -5480123022702765950
+      "samed son arka plan silinmi\u015F_4": -270328911841758012
+      "samed son arka plan silinmi\u015F_40": 2049869659698233706
+      "samed son arka plan silinmi\u015F_41": 6414072976929765384
+      "samed son arka plan silinmi\u015F_42": -8597723268150536409
+      "samed son arka plan silinmi\u015F_43": -6214848696375377438
+      "samed son arka plan silinmi\u015F_44": -3825750312935122269
+      "samed son arka plan silinmi\u015F_45": 4382759642880361572
+      "samed son arka plan silinmi\u015F_46": 89875925391027486
+      "samed son arka plan silinmi\u015F_47": 8679429906623134747
+      "samed son arka plan silinmi\u015F_48": -9025775743237218718
+      "samed son arka plan silinmi\u015F_49": 3480718640220425864
+      "samed son arka plan silinmi\u015F_5": -746783683392021169
+      "samed son arka plan silinmi\u015F_50": 7562514557574115980
+      "samed son arka plan silinmi\u015F_51": 3596932360704412138
+      "samed son arka plan silinmi\u015F_52": 6095487311027673248
+      "samed son arka plan silinmi\u015F_53": -6882143597416009915
+      "samed son arka plan silinmi\u015F_54": 8472127945391386252
+      "samed son arka plan silinmi\u015F_55": -6169508483840771941
+      "samed son arka plan silinmi\u015F_56": 3010267900650926843
+      "samed son arka plan silinmi\u015F_57": 2106040492401088851
+      "samed son arka plan silinmi\u015F_58": -1598190349337876792
+      "samed son arka plan silinmi\u015F_59": -4064751622221286096
+      "samed son arka plan silinmi\u015F_6": -6832995454272995376
+      "samed son arka plan silinmi\u015F_60": 1707450413088005790
+      "samed son arka plan silinmi\u015F_61": 4152371819435918787
+      "samed son arka plan silinmi\u015F_62": -8924672121968039232
+      "samed son arka plan silinmi\u015F_63": -5928377878646603637
+      "samed son arka plan silinmi\u015F_64": -7810607178273717133
+      "samed son arka plan silinmi\u015F_65": 5237344726444228553
+      "samed son arka plan silinmi\u015F_66": -3209632616280005907
+      "samed son arka plan silinmi\u015F_67": -1695007376721123162
+      "samed son arka plan silinmi\u015F_68": -2895171316399687863
+      "samed son arka plan silinmi\u015F_69": 2399517968031216773
+      "samed son arka plan silinmi\u015F_7": 7852221148314126064
+      "samed son arka plan silinmi\u015F_70": -6380246307752247449
+      "samed son arka plan silinmi\u015F_71": -2622667857351388410
+      "samed son arka plan silinmi\u015F_72": 2628693467919268391
+      "samed son arka plan silinmi\u015F_73": 3168848868754998527
+      "samed son arka plan silinmi\u015F_74": -1899978732177207594
+      "samed son arka plan silinmi\u015F_75": 3796054897708852178
+      "samed son arka plan silinmi\u015F_76": -1968854654861279145
+      "samed son arka plan silinmi\u015F_77": 2756723937579436620
+      "samed son arka plan silinmi\u015F_78": 7391415716943006170
+      "samed son arka plan silinmi\u015F_79": 4053639331727938453
+      "samed son arka plan silinmi\u015F_8": 2238832034176118950
+      "samed son arka plan silinmi\u015F_80": 1106308774953144538
+      "samed son arka plan silinmi\u015F_81": 9200472745053647589
+      "samed son arka plan silinmi\u015F_82": 6079530241966287666
+      "samed son arka plan silinmi\u015F_83": 7043005443205000810
+      "samed son arka plan silinmi\u015F_84": 2750759770548276634
+      "samed son arka plan silinmi\u015F_85": -4453101292473751212
+      "samed son arka plan silinmi\u015F_86": -2942247244744593790
+      "samed son arka plan silinmi\u015F_87": 1107382769240325829
+      "samed son arka plan silinmi\u015F_88": -6806017341787837079
+      "samed son arka plan silinmi\u015F_89": 1976172973615481124
+      "samed son arka plan silinmi\u015F_9": 5689100442627766426
+      "samed son arka plan silinmi\u015F_90": 4668391017782326199
+      "samed son arka plan silinmi\u015F_91": 292793938785676571
+      "samed son arka plan silinmi\u015F_92": 2627317284229714277
+      "samed son arka plan silinmi\u015F_93": 828344227066023537
+      "samed son arka plan silinmi\u015F_94": 7147430788259093326
+      "samed son arka plan silinmi\u015F_95": -8814762669180405988
+      "samed son arka plan silinmi\u015F_96": 7272854372957706768
+      "samed son arka plan silinmi\u015F_97": 6088525339040288214
+      "samed son arka plan silinmi\u015F_98": 4678802224589599280
+      "samed son arka plan silinmi\u015F_99": -2410789790629129032
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
